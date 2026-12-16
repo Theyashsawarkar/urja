@@ -13,6 +13,7 @@ shloka_source = "Bhagavad Gītā 15.12"
 # the home page (scripts/build-site.py): the pitch and three ideas
 lead = "Your battery, at a glance."
 more = "urja is the battery for Vyom: a charge ring with time to full or time left as the headline, power draw, health as a bar with a word, cycles, the power profile, and a reminder to keep the charge limit."
+still = "assets/tour/still.webp"   # on M82, demo data (until its tour is made)
 
 [[ideas]]
 title = "Time left, first"
