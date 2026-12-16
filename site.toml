@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "यदादित्यगतं तेजो जगद्भासयतेऽखिलम् ।\nयच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम् ॥"
 shloka_meaning = "The radiance of the sun that lights the whole world, and that in the moon and in fire: know that radiance as mine."
 shloka_source = "Bhagavad Gītā 15.12"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Your battery, at a glance."
+more = "urja is the battery for Vyom: a charge ring with time to full or time left as the headline, power draw, health as a bar with a word, cycles, the power profile, and a reminder to keep the charge limit."
+
+[[ideas]]
+title = "Time left, first"
+text = "The headline is what you want to know."
+icon = "live"
+
+[[ideas]]
+title = "Health in a word"
+text = "A bar and a word, not a number to decode."
+icon = "eye"
+
+[[ideas]]
+title = "A charge-limit reminder"
+text = "Keeps the battery healthy for longer."
+icon = "shield"
