@@ -29,3 +29,28 @@ icon = "eye"
 title = "A charge-limit reminder"
 text = "Keeps the battery healthy for longer."
 icon = "shield"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh urja /home/yash/.cache/vayu-tours/wt-pub/urja); times in seconds
+[tour]
+len = 27
+label = "A 27 second tour of urja: battery at a glance, power profile, one key"
+
+[[tour.chapters]]
+t = 0
+name = "urja"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Battery at a glance"
+keys = []
+
+[[tour.chapters]]
+t = 13.6
+name = "Power profile, one key"
+keys = ["p"]
+
+[[tour.chapters]]
+t = 23.0
+name = "Install"
+keys = []
